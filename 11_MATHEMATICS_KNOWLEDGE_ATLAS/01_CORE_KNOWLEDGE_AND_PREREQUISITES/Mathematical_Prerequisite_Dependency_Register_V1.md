@@ -133,7 +133,7 @@ The node names and scope below follow the parent Core Knowledge & Prerequisite M
 
 The following records capture the core relationships in Section 5 and the core route table of the parent map. Where a parent-map row groups more than one source, each source is recorded as an individual edge for traceability.
 
-| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis / evidence | Status | Scope / context | Review note | Scope / context | Review note |
+| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis / evidence | Status | Scope / context | Review note |
 |---|---|---|---|---|---|---|---|
 | D-CORE-001 | K1 | K2 | E | Core | Number operations, fractions, ratio and numerical fluency support algebraic manipulation. | Core Map §5 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 | D-CORE-002 | K0 | K2 | C | Core | Mathematical language and representation are commonly expected for independent algebra study. | Core Map §5 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
@@ -165,7 +165,7 @@ The following records capture the core relationships in Section 5 and the core r
 
 These are supportive links, not readiness gates.
 
-| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis | Status |
+| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis / evidence | Status | Scope / context | Review note |
 |---|---|---|---|---|---|---|---|
 | D-CORE-026 | K3 | K2 | H | Core | Geometric representation can enrich algebraic reasoning, but is not required for algebraic fluency. | Core Map §5 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 | D-CORE-027 | K3 | K4 | H | Core | Coordinate geometry provides a useful representation of functions and graphs. | Core Map §5 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
@@ -183,7 +183,7 @@ These are supportive links, not readiness gates.
 
 These records reproduce the E/C/H/P relationships in the gateway descriptions of the parent map. “Relevant parts” means only the portions named in the rationale; it must not be interpreted as requiring every topic in a source block.
 
-| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis | Status |
+| Dependency ID | Source | Destination | Type | Intended depth | Rationale | Basis / evidence | Status | Scope / context | Review note |
 |---|---|---|---|---|---|---|---|
 | D-GW-001 | K2 | G1 | E | Core | Algebraic fluency supports matrix operations and linear algebraic notation. | Core Map §6, G1 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 | D-GW-002 | K6 | G1 | E | Core | Introductory vectors, matrices and linear systems are the direct entry preparation. | Core Map §6, G1 | Proposed | Matrix/vector-based entry route; not every abstract entry to linear algebra. | Proposed; mathematical and pedagogical review pending. |
@@ -274,7 +274,7 @@ These records reproduce the E/C/H/P relationships in the gateway descriptions of
 
 P relationships are not prerequisites. Keep them in a separate graph layer or render them with a visually distinct, non-blocking edge.
 
-| Relationship ID | Source | Destination | Type | Intended depth | Parallel / alternative rationale | Basis | Status |
+| Relationship ID | Source | Destination | Type | Intended depth | Parallel / alternative rationale | Basis / evidence | Status | Scope / context | Review note |
 |---|---|---|---|---|---|---|---|
 | P-001 | K11 | K7 | P | Introductory / applied | Programming can be developed alongside discrete structures; it is not required for the conceptual study of sequences or combinatorics. | Core Map §5 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 | P-002 | K10 | K2–K9 | P | Introductory to core | Retired from the edge dataset: this is a general pedagogical principle, not one atomic source–destination relationship. Proof and abstraction develop alongside mathematical content. | Core Map §4, §5 | Retired | Non-atomic policy statement; not an active graph edge. | Retired from edge dataset; retained for audit. |
@@ -293,7 +293,7 @@ P relationships are not prerequisites. Keep them in a separate graph layer or re
 | P-015 | G5 | G13 | P | Advanced | Abstract algebra can provide examples of structures studied in foundations; it is not a prerequisite for all logic or set theory. | Core Map §6, G13 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 | P-016 | G5 | G14 | P | Advanced | Abstract algebra is a parallel route for algebraic coding and cryptography, not all information theory. | Core Map §6, G14 | Proposed | As stated in rationale; apply only at the named depth and route. | Proposed; mathematical and pedagogical review pending. |
 
-**Range note:** P-002 is a broad relationship family rather than one atomic edge. For a production graph, expand it into separate source–destination records only when a specific learning design needs those links. Do not treat the range notation as machine-ready edge data.
+**Legacy record note:** P-002 is retained as a Retired audit record because it was a broad pedagogical principle rather than one atomic edge. It is excluded from active graph exports. Proof and abstraction continue to develop alongside mathematical content; this principle is explained in the Core Map, not represented as a K10-to-K2–K9 dependency.
 
 ---
 
@@ -440,4 +440,4 @@ Do not expand all 14 gateways at once. The highest-value next steps are:
 |---|---|---|
 | V1 | Initial structured register, corrected for atomicity and scope | K0–K11 and G1–G14 node registry; atomic core and advanced E/C/H/P records; scoped measure-theoretic probability edge; normalized schema, lifecycle, review flags and QC |
 
-**Review status:** All V1 records are Proposed. They are captured from the parent project map and require mathematical and pedagogical review before being treated as validated for any particular course, institution or learner pathway.
+**Review status:** All active V1 dependency records are Proposed and require mathematical and pedagogical review. P-002 and P-009 are retained as Retired audit records and are excluded from active graph exports. No record is validated for a particular course, institution or learner pathway.
