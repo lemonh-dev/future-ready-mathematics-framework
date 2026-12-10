@@ -677,7 +677,8 @@ Each future topic or field page should use a consistent record:
 | Advanced directions | More specialised topics |
 | Research frontier | Current questions, only when verified |
 | Sources | Reliable textbooks, university material, professional societies or research sources |
-| Review status | Draft, mathematically reviewed, source-checked or updated |
+| Content status | Draft, In Review, Reviewed, Published or Retired, following Project Architecture V1 |
+| Review evidence | Mathematical review, source checking, pedagogical review, reviewer/date and review context, as applicable |
 
 Do not assign an official Cambridge syllabus code to an Atlas entry unless it is verified against the exact official syllabus and version. Atlas IDs are project identifiers, not Cambridge codes.
 
