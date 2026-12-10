@@ -94,7 +94,7 @@ Each important external resource should have a structured record.
 | Access model | Open, registration required, subscription or restricted |
 | Source date | Publication or update date, where available |
 | Date checked | Most recent link and metadata review |
-| Resource status | Active, unavailable, moved, archived or under review |
+| Resource status | Proposed, In Review, Active, Needs Review, Unavailable or Archived |
 | Relationship type | Reference, learning resource, research source, tool, etc. |
 | Notes | Limitations, conditions or contextual information |
 
