@@ -1,5 +1,10 @@
 # Cambridge Maths Teacher — Knowledge Base
 
+## Educational mission
+Develop people who can use mathematics to **understand the world, solve meaningful problems, and create new value**. Mathematical knowledge and attainment remain essential foundations, while the project also develops reasoning, application, informed decision-making, adaptability and responsible contribution.
+
+See [Educational Mission and Design Principles](00_PROJECT_GOVERNANCE/EDUCATIONAL_MISSION_AND_DESIGN_PRINCIPLES.md) for the graduate vision, design principles, evidence categories and mission-alignment decision filter.
+
 ## Mục đích
 Repo là nền tảng tri thức và tài liệu vận hành cho chu trình **Plan → Teach → Assess → Diagnose → Intervene → Reassess → Reflect**.
 
@@ -31,7 +36,7 @@ D1 Mathematical Inquiry · D2 Mathematical Discovery · D3 Mathematical Research
 Layer B, C và D là framework do dự án thiết kế, không phải framework/syllabus chính thức hoặc được Cambridge chứng nhận. Folder hoặc tài liệu được tạo không đồng nghĩa mapping hay framework đã được kiểm định.
 
 ## Cấu trúc repo
-- `00_PROJECT_GOVERNANCE`: kiến trúc, nguồn, version, change control.
+- `00_PROJECT_GOVERNANCE`: mission, kiến trúc, nguồn, version, change control.
 - `01_CURRICULUM`: Layer A theo shared framework và qualification.
 - `02_FUTURE_READY_FRAMEWORK`: FRMC, mapping, integration, assessment, pilot.
 - `03_PEDAGOGY`: teaching strategies và lesson planning.
