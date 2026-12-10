@@ -512,6 +512,12 @@ Each future edge should carry:
 
 ---
 
+## 13. Related structured register
+
+The [Mathematical Prerequisite Dependency Register V1](Mathematical_Prerequisite_Dependency_Register_V1.md) converts the relationships in this map into traceable records with stable IDs, relationship types, intended depth, rationale, source section and review status. All V1 records are Proposed and require context-specific mathematical and pedagogical review.
+
+---
+
 ## 13. Version record
 
 | Version | Status | Scope |
