@@ -35,6 +35,9 @@ D1 Mathematical Inquiry · D2 Mathematical Discovery · D3 Mathematical Research
 
 Layer B, C và D là framework do dự án thiết kế, không phải framework/syllabus chính thức hoặc được Cambridge chứng nhận. Folder hoặc tài liệu được tạo không đồng nghĩa mapping hay framework đã được kiểm định.
 
+## Mathematics Knowledge Atlas
+The [Mathematics Knowledge Atlas V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/Mathematics_Knowledge_Atlas_V1.md) maps mathematical knowledge from first ideas and foundations to major domains, advanced specialisations, interdisciplinary applications and research frontiers. It is a project-designed, lifelong-learning map; it is not an official Cambridge curriculum or a single compulsory sequence.
+
 ## Cấu trúc repo
 - `00_PROJECT_GOVERNANCE`: mission, kiến trúc, nguồn, version, change control.
 - `01_CURRICULUM`: Layer A theo shared framework và qualification.
@@ -47,6 +50,7 @@ Layer B, C và D là framework do dự án thiết kế, không phải framework
 - `08_AI_WORKFLOWS`: prompt library.
 - `09_SPECIALISATION_PATHWAYS`: Layer C taxonomy và mathematical prerequisites.
 - `10_MATHEMATICAL_RESEARCH_AND_INNOVATION`: Layer D research and innovation framework.
+- `11_MATHEMATICS_KNOWLEDGE_ATLAS`: cross-layer map of mathematical knowledge, pathways and research frontiers.
 
 ## Source hierarchy
 Official syllabus/curriculum → official examination materials/mark schemes → teacher/school documentation → verified project mappings → established mathematics/pedagogy → AI recommendations.
