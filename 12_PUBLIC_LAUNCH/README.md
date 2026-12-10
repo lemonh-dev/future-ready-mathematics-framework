@@ -1,12 +1,12 @@
 # Public Launch
 
 **Workstream:** Public Launch V1  
-**Parent repository:** [mathematics-knowledge-atlas](https://github.com/lemonh-dev/mathematics-knowledge-atlas)  
+**Parent repository:** [future-ready-mathematics-framework](https://github.com/lemonh-dev/future-ready-mathematics-framework)  
 **Status:** Proposed — repository structure established; deliverables remain subject to their individual status.
 
 ## Purpose
 
-This folder manages the public release workstream for the Mathematics Knowledge Atlas / FUTURE-READY MATHEMATICS FRAMEWORK.
+This folder manages the public release workstream for the FUTURE-READY MATHEMATICS FRAMEWORK (FRMF).
 
 It governs how maintained mathematical knowledge is organised for public discovery, reviewed for publication, presented through the website and released incrementally.
 
@@ -14,15 +14,15 @@ It does **not** own or duplicate the underlying mathematical knowledge taxonomy.
 
 ## Document map
 
-| Folder | Responsibility | Planned primary document |
+| Folder | Responsibility | Primary document |
 |---|---|---|
-| `00_STRATEGY` | Purpose, audience, positioning, launch phases and success measures | `Public_Launch_Strategy_V1.md` |
-| `01_PUBLICATION_GOVERNANCE` | Publication status, source attribution, review, licensing and correction rules | `Public_Publication_Standards_V1.md` |
-| `02_INFORMATION_ARCHITECTURE` | Public content model, navigation and relationship patterns | `Public_Information_Architecture_V1.md` |
-| `03_WEBSITE_ARCHITECTURE` | Website sitemap, page roles and URL/navigation structure | `Public_Website_Sitemap_V1.md` |
-| `04_EXECUTION` | Delivery workstreams, backlog, dependencies, release gates and metrics | `Public_Launch_Backlog_V1.md` |
+| `00_STRATEGY` | Purpose, audience, positioning, launch phases and success measures | [Public_Launch_Strategy_V1.md](00_STRATEGY/Public_Launch_Strategy_V1.md) |
+| `01_PUBLICATION_GOVERNANCE` | Publication status, source attribution, review, licensing and correction rules | [Public_Publication_Standards_V1.md](01_PUBLICATION_GOVERNANCE/Public_Publication_Standards_V1.md) |
+| `02_INFORMATION_ARCHITECTURE` | Public content model, navigation and relationship patterns | [Public_Information_Architecture_V1.md](02_INFORMATION_ARCHITECTURE/Public_Information_Architecture_V1.md) |
+| `03_WEBSITE_ARCHITECTURE` | Website sitemap, page roles and URL/navigation structure | [Public_Website_Sitemap_V1.md](03_WEBSITE_ARCHITECTURE/Public_Website_Sitemap_V1.md) |
+| `04_EXECUTION` | Delivery workstreams, backlog, dependencies, release gates and metrics | [Public_Launch_Backlog_V1.md](04_EXECUTION/Public_Launch_Backlog_V1.md) |
 
-The four supporting V1 documents were prepared as a document pack. Their individual status remains **Proposed** until reviewed and approved. The strategy document should be stored in `00_STRATEGY` when its approved working copy is added.
+The five Public Launch V1 documents are stored in their designated workstream folders. Their individual status remains **Proposed** until reviewed and approved.
 
 ## Official storage
 
