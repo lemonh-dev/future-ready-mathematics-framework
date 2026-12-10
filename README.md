@@ -40,6 +40,8 @@ The [Mathematics Knowledge Atlas V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/Mathematics_
 
 The [Mathematical Core Knowledge & Prerequisite Map V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md) adds multi-path dependencies from core knowledge blocks to advanced mathematical gateways. Its E/C/H/P classifications are project-designed and require context-specific review; they are not universal or official prerequisites.
 
+The [Mathematical Prerequisite Dependency Register V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Prerequisite_Dependency_Register_V1.md) provides a structured, reviewable record of core and advanced dependencies. Its records are initially Proposed, not validated.
+
 ## Cấu trúc repo
 - `00_PROJECT_GOVERNANCE`: mission, kiến trúc, nguồn, version, change control.
 - `01_CURRICULUM`: Layer A theo shared framework và qualification.
