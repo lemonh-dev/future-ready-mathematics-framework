@@ -380,7 +380,7 @@ For each reviewed record, add:
 - decision and status;
 - next review trigger, if applicable.
 
-Do not set a record to Validated-context without naming the context. A relationship validated in one course is not automatically universal.
+Do not mark a record Validated in Context without naming the context. A relationship validated in one course is not automatically universal.
 
 ---
 
