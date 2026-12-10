@@ -9,208 +9,88 @@
 
 ---
 
-## 1. Strategic Vision
+## 1. Strategic Position
 
-Mathematics Knowledge Atlas aims to provide a global navigation map for mathematical knowledge and discovery.
+MKA is positioned as an open, cross-layer navigation and discovery system for mathematical knowledge. Its strategic contribution is to make the landscape of mathematics easier to understand and traverse by connecting knowledge territories, concepts, relationships, applications, specialisations and research directions.
 
-It helps people explore the landscape of mathematics, understand where they are, identify meaningful learning pathways, discover connections with other disciplines, explore specialisation opportunities, and understand how mathematical knowledge advances through research and innovation.
+MKA complements the authoritative work of FRMF layers and the wider mathematical and educational ecosystem. It does not seek to become a universal curriculum, an exhaustive content repository or a replacement for established institutions and resources.
 
-**Vision:** A world in which everyone can discover, understand, navigate and connect mathematical knowledge, regardless of age, educational background or starting point.
+**Strategic proposition:** MKA helps people see how mathematical knowledge fits together and discover meaningful directions for further exploration.
 
 **Tagline:** Explore. Understand. Connect. Discover.
 
-## 2. Strategic Mission
+## 2. Strategic Differentiation
 
-MKA provides an accessible, structured and interconnected map of mathematical knowledge.
+MKA's value is created by the quality of the connections and navigation it provides, not simply by the volume of topics listed.
 
-Its mission is to:
+Its intended differentiation rests on:
+- A coherent, expandable map of mathematical knowledge.
+- Explicit and appropriately qualified prerequisite relationships.
+- Multiple entry points and non-linear routes.
+- Meaningful connections between mathematical domains and other disciplines.
+- Links from mathematical knowledge to applications, specialisations and research.
+- Transparent source provenance, review status and limitations.
+- Accessibility for people with different ages, backgrounds and starting points.
 
-1. Make the landscape of mathematics visible and understandable.
-2. Help learners identify their current position within that landscape.
-3. Show the knowledge and prerequisites needed to progress.
-4. Reveal connections between mathematics, science, technology and the wider world.
-5. Help people explore mathematical specialisations and applications.
-6. Introduce pathways from learning and exploration towards research and new knowledge.
-7. Connect users with relevant, trustworthy external knowledge resources and institutions.
+The five navigation functions — Locate, Navigate, Connect, Explore and Discover — are defined and governed in the **User Journey & Navigation Model V1**. This document does not redefine their user-facing behaviour.
 
-## 3. Intended Audience
+## 3. Strategic Position Within FRMF
 
-MKA is designed for anyone interested in mathematics, regardless of age or educational level. Potential audiences include curious beginners, school and university students, teachers, independent learners, researchers, academics, professionals, and people exploring mathematics-related disciplines.
+MKA is a child project of FRMF and a cross-layer knowledge navigation resource. It is not an additional FRMF layer.
 
-MKA is not restricted to a particular qualification, age group, academic institution or professional background.
+The parent framework remains the authority for:
+- Layer A — Mathematical Knowledge / Curriculum.
+- Layer B — Mathematical Competencies.
+- Layer C — Mathematical Specialisation.
+- Layer D — Mathematical Research & Innovation.
 
-## 4. The Five Core Navigation Questions
+MKA links to these layers and helps users navigate relevant mathematical knowledge across them. Ownership of each layer's definitions, frameworks and authoritative deliverables remains with the respective FRMF layer.
 
-The user experience is organised around five connected questions. These are navigation functions, not additional FRMF layers or MKA horizons.
+The detailed ownership boundaries are defined in **Project Charter V1** and **Project Architecture V1**.
 
-### 4.1 Locate — Where Am I?
+## 4. Strategic Principles
 
-Help users understand their current position within the mathematical knowledge landscape.
-
-This includes relevant domains and topics, related foundational knowledge, connections to previously explored concepts, and possible next areas of exploration.
-
-The system should support self-navigation without assuming that every user has a formal qualification or fixed learning level.
-
-### 4.2 Navigate — What Should I Learn Next?
-
-Help users identify meaningful pathways from their current knowledge towards a chosen topic or goal.
-
-This includes:
-- Essential prerequisites.
-- Common prerequisites.
-- Helpful knowledge.
-- Parallel learning opportunities.
-- Alternative routes where appropriate.
-
-Prerequisite relationships should be explicitly recorded and supported by evidence or expert review.
-
-### 4.3 Connect — How Does Mathematics Connect to the World?
-
-Reveal relationships between mathematical knowledge and other disciplines, including:
-- Physics and natural sciences.
-- Engineering and technology.
-- Computer science, data science and artificial intelligence.
-- Economics, finance and business.
-- Biology, medicine and life sciences.
-- Social sciences and interdisciplinary research.
-
-Connections should explain how mathematics is used, why it matters and what knowledge is shared between disciplines.
-
-### 4.4 Explore — What Specialisations Can I Pursue?
-
-Help users discover possible directions for further study, professional application and intellectual development.
-
-MKA connects this exploration to the six specialisation families defined in FRMF Layer C:
-
-1. Mathematical Sciences.
-2. Computing, Data & AI.
-3. Engineering & Technology.
-4. Physical & Natural Sciences.
-5. Economics, Finance & Business.
-6. Health, Life & Social Sciences.
-
-MKA should explain the mathematical foundations relevant to each pathway rather than treating specialisations as isolated career lists.
-
-### 4.5 Discover — How Can I Reach Research and Create New Knowledge?
-
-Introduce the development from learning established mathematics towards investigating open questions and contributing new knowledge.
-
-Relevant activities include asking mathematical questions, identifying problems, formulating conjectures and hypotheses, developing models, constructing proofs, conducting computational or experimental investigations, communicating research, and contributing to innovation and interdisciplinary work.
-
-This function connects to FRMF Layer D. It does not imply that every learner must become a researcher.
-
-## 5. Position Within FRMF
-
-MKA is a child project of FUTURE-READY MATHEMATICS FRAMEWORK. It is a cross-layer knowledge navigation and discovery system, not an additional FRMF layer.
-
-| FRMF component | Relationship with MKA |
-|---|---|
-| Layer A — Mathematical Knowledge / Curriculum | Provides the foundational knowledge landscape |
-| Layer B — Mathematical Competencies | Helps users understand competencies needed to engage with mathematics |
-| Layer C — Mathematical Specialisation | Provides routes into mathematical and interdisciplinary specialisations |
-| Layer D — Mathematical Research & Innovation | Connects advanced knowledge with research and innovation pathways |
-
-MKA provides navigation across these layers without replacing their authoritative framework documents.
-
-## 6. Relationship with the Seven Horizons
-
-MKA uses seven knowledge horizons to organise exploration by depth and scope:
-
-- H1 — Curiosity & Mathematical Literacy
-- H2 — Core Foundations
-- H3 — Core Mathematical Structures
-- H4 — Major Mathematical Domains
-- H5 — Advanced Mathematics
-- H6 — Specialisation & Integration
-- H7 — Research Frontiers
-
-The five navigation functions operate across the seven horizons.
-
-Horizons are not age bands, qualification levels, compulsory stages or a universal prerequisite sequence. Users may explore different horizons according to their interests, prior knowledge and goals.
-
-## 7. What MKA Is — and Is Not
-
-### MKA is:
-- A mathematical knowledge atlas.
-- A navigation and discovery system.
-- A structured map of mathematical concepts and domains.
-- A representation of prerequisite and conceptual relationships.
-- A bridge between mathematics and other disciplines.
-- A guide to learning, specialisation and research pathways.
-- A connector to external knowledge resources.
-
-### MKA is not:
-- A replacement for universities, schools or educational institutions.
-- A replacement for existing mathematics websites or learning platforms.
-- A comprehensive repository of every mathematical publication.
-- A provider of formal qualifications or academic accreditation.
-- A ranking system for educational or research organisations.
-- A claim of ownership over mathematical knowledge.
-- A requirement that every learner follow the same learning route.
-
-## 8. Strategic Differentiation
-
-MKA should create value through the integration of five navigation functions: Locate, Navigate, Connect, Explore and Discover.
-
-Its strategic value is not determined primarily by the number of topics stored. It depends on:
-- The quality and clarity of the knowledge structure.
-- The reliability of prerequisite relationships.
-- The usefulness of learning and discovery pathways.
-- The quality of interdisciplinary connections.
-- The accessibility of navigation for different audiences.
-- The reliability and provenance of linked external resources.
-- The ability to help users understand the broader mathematical landscape.
-
-## 9. Design Principles
-
-1. **Knowledge Integrity:** mathematical definitions, relationships and classifications must be accurate, traceable and appropriately reviewed.
+1. **Knowledge Integrity:** mathematical content, relationships and classifications must be accurate, traceable and appropriately reviewed.
 2. **Open Access:** the knowledge map should be accessible to a broad audience wherever licensing and technical constraints permit.
-3. **Lifelong Discovery:** users should be able to explore mathematics at different levels and throughout their lives.
-4. **Non-Competition:** MKA should complement the existing mathematical and educational ecosystem rather than attempt to replace it.
-5. **Interconnection:** knowledge should be represented through meaningful relationships rather than disconnected lists.
-6. **Transparency:** sources, contributors, review status, limitations and external relationships must be clearly identified.
-7. **Human Intellectual Autonomy:** the system should support exploration and decision-making, not prescribe one compulsory educational or career route.
+3. **Lifelong Discovery:** people should be able to explore mathematics at different depths throughout their lives.
+4. **Complementarity:** MKA should complement existing mathematical, educational, institutional and research resources rather than claim to replace them.
+5. **Interconnection:** represent meaningful relationships rather than disconnected lists.
+6. **Transparency:** identify sources, contributors, review status, limitations and external relationships.
+7. **Human Intellectual Autonomy:** support exploration and informed decisions without prescribing one compulsory educational or career route.
 
-## 10. Strategic Success Measures
+Detailed rules for external resource selection, attribution, licensing, links and formal relationships are defined in **Knowledge Ecosystem & Linking Policy V1**.
+
+## 5. Strategic Success Measures
 
 Potential indicators include:
-- Coverage and review status of core mathematical knowledge nodes.
-- Percentage of important prerequisite relationships with documented evidence.
-- Coverage of interdisciplinary connections.
-- Number and quality of useful learning pathways.
-- Accessibility and usability of navigation.
-- Reliability and currency of external links.
-- User ability to identify relevant next steps.
-- Quality of contributions and corrections from the community.
+- Coverage and review status of priority mathematical knowledge nodes.
+- Proportion of high-impact prerequisite relationships with documented rationale and appropriate review.
+- Coverage and quality of meaningful interdisciplinary connections.
+- Usefulness and diversity of learning and discovery pathways.
+- Users' ability to locate a topic and identify relevant next directions.
+- Accessibility and usability across different entry points.
+- Reliability and maintenance status of external resources.
+- Quality of corrections and contributions from reviewers and the wider community.
 
-Usage volume alone should not be treated as proof of educational or intellectual impact.
+Usage volume, page views and clicks alone are not evidence of educational or intellectual impact. Measures should be interpreted alongside content quality, user feedback and observed navigation outcomes.
 
-## 11. Scope Control and Development Sequence
+## 6. Strategic Development Direction
 
-**V1 — Knowledge Foundation**
-- Mathematical knowledge taxonomy.
-- Core knowledge map.
-- Prerequisite dependency register.
-- Basic navigation and exploration.
+The following sequence is a product-development recommendation. It is not a user learning sequence and does not change the five-function navigation model.
 
-**V2 — Connections and Specialisation**
-- Interdisciplinary knowledge connections.
-- Specialisation pathways.
-- External knowledge ecosystem integration.
+| Release direction | Strategic focus | Illustrative capability |
+|---|---|---|
+| V1 — Knowledge Foundation | Establish trustworthy foundations | Taxonomy, core knowledge map, prerequisite register, basic topic navigation |
+| V2 — Connections & Specialisation | Expand the value of relationships | Cross-domain connections, specialisation exploration, curated external resources |
+| V3 — Research & Personal Discovery | Support deeper exploration | Research-frontier navigation, goal-based routes and optional personal journey capabilities |
 
-**V3 — Research and Discovery**
-- Research pathways.
-- Advanced knowledge exploration.
-- Discovery-oriented navigation.
-- More personalised navigation capabilities, subject to evidence and feasibility.
+Release scope and readiness must be determined through approved backlog, quality gates, available evidence and maintenance capacity. A capability may be conceptually part of MKA before it is implemented in a particular release.
 
-This is a development recommendation, not a mandatory user learning sequence.
+## 7. Scope and Change Control
 
-## 12. Governance and Change Control
+This document governs MKA's strategic differentiation and development direction. It does not redefine the project vision, mission, audience, scope or decision rights established in **Project Charter V1**; the internal knowledge model established in **Project Architecture V1**; or the user-facing navigation model established in **User Journey & Navigation Model V1**.
 
-This document defines the strategic positioning of MKA. Changes to its mission, scope or relationship with FRMF require project-owner review.
-
-MKA must not independently modify the four-layer FRMF architecture. Any proposed new navigation function must be evaluated against the existing five functions before being introduced as a separate core capability.
+Changes that affect the FRMF parent architecture, MKA's approved scope or cross-project commitments require the relevant project-owner review. A proposed additional core navigation function must first be assessed against the existing five functions in the User Journey document.
 
 ---
 
