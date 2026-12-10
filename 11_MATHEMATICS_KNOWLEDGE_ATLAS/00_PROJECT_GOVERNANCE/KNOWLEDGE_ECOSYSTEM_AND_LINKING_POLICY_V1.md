@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This policy defines how Mathematics Knowledge Atlas connects with external mathematical, educational, scientific and research resources.
+This policy defines how Mathematics Knowledge Atlas connects with external mathematical, educational, scientific and research resources. It governs external-resource records and ecosystem relationships only. Internal mathematical knowledge nodes, taxonomy, prerequisite relationships and their lifecycle are governed by Project Architecture V1. User-facing placement of external links is described in User Journey & Navigation Model V1.
 
 MKA is designed to complement the existing knowledge ecosystem. It does not seek to replace, compete with or duplicate the core services of established educational platforms, universities, research organisations, publishers or knowledge projects.
 
@@ -183,16 +183,31 @@ Recommended checks:
 
 A broken link should not automatically result in deletion of its associated knowledge node.
 
-## 12. Quality and Trust Labels
+## 12. External Resource Status and Quality Assessment
 
-MKA may use internal review labels to distinguish resource quality.
+Keep the operational status of an external resource separate from its quality assessment.
 
-- **Reviewed:** Basic metadata and relevance have been checked.
-- **Trusted Source:** The source has been assessed as suitable for the stated purpose.
-- **Needs Review:** Important information is incomplete or requires further assessment.
-- **Archived:** The resource is no longer actively maintained but remains historically relevant.
+### 12.1 Resource status
 
-These labels describe MKA's own review process. They must not be presented as external accreditation or official institutional approval.
+Use the following status values in the resource record:
+
+- **Proposed:** identified but not yet checked for inclusion.
+- **In Review:** relevance, metadata, access and reliability are being checked.
+- **Active:** approved for use and currently considered accessible and relevant.
+- **Needs Review:** a material change, uncertainty or maintenance issue requires reassessment.
+- **Unavailable:** the destination cannot currently be accessed or verified.
+- **Archived:** no longer actively recommended, but retained for historical or reference value.
+
+### 12.2 Quality assessment
+
+Quality assessments may include:
+
+- **Reviewed:** basic metadata and relevance have been checked and the review is recorded.
+- **Trusted Source:** the provider and resource have been assessed as suitable for the stated purpose and context.
+
+A resource may be Active without being labelled Trusted Source. `Reviewed` and `Trusted Source` are assessment labels, not resource lifecycle statuses. `Needs Review`, `Unavailable` and `Archived` describe resource status, not source quality.
+
+These labels describe MKA's own process. They must not be presented as external accreditation or official institutional approval.
 
 ## 13. Conflicts of Interest and Commercial Transparency
 
@@ -225,7 +240,7 @@ MKA is responsible for accurately representing the resources it links to, mainta
 
 ## 16. Governance
 
-This policy governs external resource discovery, linking, attribution and ecosystem relationships within MKA.
+This policy is the authoritative MKA document for external resource discovery, linking, attribution, licensing considerations and ecosystem relationships. It does not govern the mathematical validity of internal knowledge nodes or prerequisite edges; those remain under Project Architecture V1 and the relevant content review process.
 
 Changes require review by the MKA project owner.
 
