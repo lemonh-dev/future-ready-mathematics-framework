@@ -728,7 +728,7 @@ These should be developed as separate modules, with appropriate expert review an
 ## 18. Recommended next development sequence
 
 1. **Atlas taxonomy review:** review the domains, boundaries, overlaps and naming conventions.
-2. **Core concept and prerequisite map:** build a more detailed dependency graph from foundations through core mathematics.
+2. **Dependency register review:** mathematically and pedagogically review the new structured register, then refine high-impact edges and build a machine-readable graph.
 3. **Domain maps:** expand each major domain into subdomains, concepts and representative questions.
 4. **Learning pathways:** create several verified routes from different starting points and destinations.
 5. **Discovery collection:** curate accessible mathematical wonders, problems, visualisations and investigations.
@@ -736,6 +736,8 @@ These should be developed as separate modules, with appropriate expert review an
 7. **Learner-facing visual atlas:** translate the knowledge architecture into an interactive or printable map, while keeping the underlying content structured and maintainable.
 
 **Core prerequisite map created:** see [Mathematical Core Knowledge & Prerequisite Map V1](01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md). It defines K0–K11 core knowledge blocks, an E/C/H/P relationship scheme, core routes and 14 advanced gateways. It is a project-designed V1 map and requires expert review before any edge is treated as validated for a particular course or learner pathway.
+
+**Structured dependency register created:** see [Mathematical Prerequisite Dependency Register V1](01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Prerequisite_Dependency_Register_V1.md). It records core and advanced relationships with stable IDs, depth, rationale and review status, while separating parallel/alternative links from prerequisite edges. All records are Proposed pending review.
 
 ---
 
