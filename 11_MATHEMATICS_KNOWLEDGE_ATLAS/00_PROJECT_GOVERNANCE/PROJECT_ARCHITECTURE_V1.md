@@ -133,11 +133,14 @@ The structure below separates project governance from mathematical content. It d
 - 00_PROJECT_GOVERNANCE/
   - PROJECT_CHARTER_V1.md
   - PROJECT_ARCHITECTURE_V1.md
+  - STRATEGIC_POSITIONING_V1.md
+  - KNOWLEDGE_ECOSYSTEM_AND_LINKING_POLICY_V1.md
+  - USER_JOURNEY_AND_NAVIGATION_MODEL_V1.md
 - 01_CORE_KNOWLEDGE_AND_PREREQUISITES/
   - Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md
   - Mathematical_Prerequisite_Dependency_Register_V1.md
 
-The two governance files and README are introduced by this V1 governance change. Existing core knowledge files remain in their current location.
+The five governance documents and README form the current MKA governance set on this branch. Existing core knowledge files remain in their current location.
 
 ### 6.2 Possible future extensions
 
