@@ -735,7 +735,7 @@ These should be developed as separate modules, with appropriate expert review an
 6. **Advanced and frontier references:** add source-checked specialist reading and carefully maintained open-problem entries.
 7. **Learner-facing visual atlas:** translate the knowledge architecture into an interactive or printable map, while keeping the underlying content structured and maintainable.
 
-**Recommended immediate priority:** review the taxonomy and build the core concept/prerequisite map. A visually impressive map built before its relationships are checked risks misleading learners about what connects to what.
+**Core prerequisite map created:** see [Mathematical Core Knowledge & Prerequisite Map V1](01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md). It defines K0–K11 core knowledge blocks, an E/C/H/P relationship scheme, core routes and 14 advanced gateways. It is a project-designed V1 map and requires expert review before any edge is treated as validated for a particular course or learner pathway.
 
 ---
 
