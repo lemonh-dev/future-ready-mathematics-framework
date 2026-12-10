@@ -38,6 +38,8 @@ Layer B, C và D là framework do dự án thiết kế, không phải framework
 ## Mathematics Knowledge Atlas
 The [Mathematics Knowledge Atlas V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/Mathematics_Knowledge_Atlas_V1.md) maps mathematical knowledge from first ideas and foundations to major domains, advanced specialisations, interdisciplinary applications and research frontiers. It is a project-designed, lifelong-learning map; it is not an official Cambridge curriculum or a single compulsory sequence.
 
+The [Mathematical Core Knowledge & Prerequisite Map V1](11_MATHEMATICS_KNOWLEDGE_ATLAS/01_CORE_KNOWLEDGE_AND_PREREQUISITES/Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md) adds multi-path dependencies from core knowledge blocks to advanced mathematical gateways. Its E/C/H/P classifications are project-designed and require context-specific review; they are not universal or official prerequisites.
+
 ## Cấu trúc repo
 - `00_PROJECT_GOVERNANCE`: mission, kiến trúc, nguồn, version, change control.
 - `01_CURRICULUM`: Layer A theo shared framework và qualification.
