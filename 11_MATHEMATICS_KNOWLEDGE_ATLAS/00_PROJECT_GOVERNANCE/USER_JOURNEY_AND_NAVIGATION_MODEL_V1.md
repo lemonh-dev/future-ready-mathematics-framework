@@ -132,14 +132,14 @@ Help users move from existing knowledge towards a selected topic or goal.
 
 MKA uses the following project-defined prerequisite categories:
 
-| Code | Category | Meaning |
+| Code | Category | User-facing interpretation |
 |---|---|---|
-| E | Essential | Normally required to understand the target knowledge |
-| C | Common | Frequently required or encountered |
-| H | Helpful | Useful but not always necessary |
-| P | Parallel | Can be studied alongside the target knowledge |
+| E | Essential | Show as required for the stated destination, intended depth and context recorded in the relationship. |
+| C | Common | Show as frequently expected or used, but not universal. |
+| H | Helpful | Show as useful supporting knowledge, not a blocking requirement. |
+| P | Parallel | Show as a concurrent or alternative route, not a blocking prerequisite. |
 
-These categories are project conventions, not universal academic standards.
+These categories are project conventions, not universal academic standards. Project Architecture V1 is the authoritative source for their definitions and relationship-record requirements. This User Journey document describes how the categories are presented to users and must not create alternative definitions.
 
 The system must distinguish a prerequisite relationship from a mere conceptual association.
 
@@ -281,7 +281,7 @@ The five navigation functions operate across the seven MKA horizons.
 
 This table indicates likely navigation emphasis, not exclusive access. Every function may be relevant at multiple horizons.
 
-Horizons organise knowledge exploration by depth and scope. They are not age categories or compulsory learning stages.
+Horizons organise knowledge exploration by depth and scope. Mathematics Knowledge Atlas V1 is the authoritative source for their names, scope and interpretation. This document describes how the horizons inform navigation; they are not age categories or compulsory learning stages.
 
 ## 10. Relationship with FRMF Layers
 
@@ -293,7 +293,7 @@ Horizons organise knowledge exploration by depth and scope. They are not age cat
 | Explore | Layer C |
 | Discover | Layer D |
 
-These relationships are indicative. The functions can cross multiple layers, and no function creates a new FRMF layer.
+These relationships are indicative. The functions can cross multiple layers, and no function creates a new FRMF layer. Project Charter V1 and Project Architecture V1 remain authoritative for FRMF ownership boundaries and MKA's responsibilities at each interface.
 
 ## 11. Personal Learning Journey
 
@@ -392,7 +392,7 @@ Examples:
 - A specialisation page may link to university programmes and professional resources.
 - A research page may link to publications and research repositories.
 
-All external resources must follow the MKA Knowledge Ecosystem and Linking Policy.
+All external resources must follow the MKA Knowledge Ecosystem and Linking Policy, which is the authoritative source for resource metadata, status, attribution, licensing considerations and partnership transparency.
 
 Links must not imply formal partnerships or endorsements unless explicitly confirmed.
 
@@ -439,7 +439,7 @@ Page views and clicks alone are insufficient evidence of learning or discovery.
 
 ## 17. Governance
 
-This model defines the proposed user experience for MKA.
+This model is the authoritative source for MKA's five user-facing navigation functions, entry points, journey logic and page architecture. It does not redefine the internal knowledge model, prerequisite relationship definitions, Seven Horizons or FRMF layer ownership, which are governed by Project Architecture V1, Mathematics Knowledge Atlas V1 and Project Charter V1 respectively.
 
 It does not change:
 - The four-layer FRMF architecture.
