@@ -3,22 +3,32 @@
 ## Mục đích
 Repo là nền tảng tri thức và tài liệu vận hành cho chu trình **Plan → Teach → Assess → Diagnose → Intervene → Reassess → Reflect**.
 
-## Kiến trúc hai lớp
-- **Layer A — Cambridge Curriculum Knowledge:** syllabus, Learning Objectives, progression, prerequisites và assessment requirements được quản lý theo nguồn và version.
-- **Layer B — Future-Ready Mathematics Framework (FRMC):** competency overlay do dự án thiết kế, không phải syllabus hay framework chính thức của Cambridge; được tích hợp vào Layer A, không tạo chương trình song song.
+## Kiến trúc bốn lớp
+- **Layer A — Mathematical Knowledge / Curriculum:** syllabus, Learning Objectives, progression, prerequisites và assessment requirements được quản lý theo nguồn và version.
+- **Layer B — Mathematical Competencies:** Future-Ready Mathematics Competencies (FRMC), một competency overlay do dự án thiết kế, tích hợp vào Layer A chứ không tạo syllabus song song.
+- **Layer C — Mathematical Specialisation:** bản đồ các nhóm chuyên ngành và các prerequisite toán học, kết nối nền tảng phổ thông với bối cảnh học tập/nghề nghiệp chuyên sâu.
+- **Layer D — Mathematical Research & Innovation:** inquiry, discovery, research, computational experimentation, innovation và interdisciplinary contribution.
 
-### Sáu năng lực FRMC đề xuất
+A–D là bản đồ tri thức, năng lực và cách sử dụng toán học; không phải bốn cấp học tuyến tính hay một lộ trình bắt buộc. Layer D không phải đích đến bắt buộc của mọi người học.
+
+### Layer B — Sáu năng lực FRMC
 FR1 Mathematical Fluency · FR2 Mathematical Reasoning · FR3 Mathematical Modelling · FR4 Data & Computational Literacy · FR5 Mathematical Decision-making · FR6 Mathematical Adaptability.
 
-## Phạm vi và trạng thái
+### Layer C — Sáu nhóm chuyên ngành
+Mathematical Sciences · Computing, Data & AI · Engineering & Technology · Physical & Natural Sciences · Economics, Finance & Business · Health, Life & Social Sciences.
+
+### Layer D — Sáu nhóm năng lực
+D1 Mathematical Inquiry · D2 Mathematical Discovery · D3 Mathematical Research · D4 Computational & Experimental Mathematics · D5 Mathematical Innovation · D6 Interdisciplinary Contribution.
+
+## Trạng thái và phạm vi
 | Qualification | Trạng thái |
 |---|---|
 | Cambridge Primary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
 | Cambridge Lower Secondary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
-| Cambridge IGCSE Mathematics | Phạm vi mở rộng; cần bổ sung syllabus/version chính thức trước mapping chi tiết |
-| Cambridge International AS & A Level Mathematics | Phạm vi mở rộng; cần xác nhận syllabus, route và version trước mapping chi tiết |
+| Cambridge IGCSE Mathematics | Cần bổ sung syllabus/version chính thức trước mapping chi tiết |
+| Cambridge International AS & A Level Mathematics | Cần xác nhận syllabus, route và version trước mapping chi tiết |
 
-Cấu trúc folder không đồng nghĩa curriculum mapping đã hoàn tất.
+Layer B, C và D là framework do dự án thiết kế, không phải framework/syllabus chính thức hoặc được Cambridge chứng nhận. Folder hoặc tài liệu được tạo không đồng nghĩa mapping hay framework đã được kiểm định.
 
 ## Cấu trúc repo
 - `00_PROJECT_GOVERNANCE`: kiến trúc, nguồn, version, change control.
@@ -30,6 +40,8 @@ Cấu trúc folder không đồng nghĩa curriculum mapping đã hoàn tất.
 - `06_RESOURCES`: resource catalogue.
 - `07_TEACHER_WORKSPACE`: notes và knowledge-base tracking.
 - `08_AI_WORKFLOWS`: prompt library.
+- `09_SPECIALISATION_PATHWAYS`: Layer C taxonomy và mathematical prerequisites.
+- `10_MATHEMATICAL_RESEARCH_AND_INNOVATION`: Layer D research and innovation framework.
 
 ## Source hierarchy
 Official syllabus/curriculum → official examination materials/mark schemes → teacher/school documentation → verified project mappings → established mathematics/pedagogy → AI recommendations.
@@ -37,8 +49,8 @@ Official syllabus/curriculum → official examination materials/mark schemes →
 Phân biệt rõ official source, teacher-created resource, project framework, AI recommendation và inference.
 
 ## Dữ liệu và kiểm soát
-Tài liệu hiện có chỉ định `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator`, là nguồn LO authoritative cho Primary/Lower Secondary. Markdown chỉ là hướng dẫn tra cứu, không thay workbook. IGCSE và AS/A Level cần nguồn/version riêng.
+Tài liệu nội bộ chỉ định `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator`, là nguồn LO authoritative cho Primary/Lower Secondary. Markdown chỉ là hướng dẫn tra cứu, không thay workbook. IGCSE và AS/A Level cần nguồn/version riêng.
 
-Mỗi Layer B activity phải liên kết một mục tiêu Layer A đã xác minh, có evidence, differentiation và time impact. FRMC rubric không phải Cambridge marks.
+Mỗi Layer B activity phải liên kết một mục tiêu Layer A đã xác minh, có evidence, differentiation và time impact. FRMC rubric không phải Cambridge marks. Layer C prerequisites là định hướng học thuật, không phải admissions rules. Layer D yêu cầu phân biệt personal discovery với global novelty, proof với empirical evidence, và prototype với validated impact.
 
 Xem [Project Architecture](00_PROJECT_GOVERNANCE/PROJECT_ARCHITECTURE.md).
