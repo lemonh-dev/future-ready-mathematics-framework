@@ -54,12 +54,12 @@ Each relationship is classified from the perspective of the **destination topic*
 
 | Code | Relationship | Meaning |
 |---|---|---|
-| **E — Essential** | Essential prerequisite | Normally needed to understand the destination at the stated depth. If missing, establish it first. |
+| **E — Essential** | Essential prerequisite | Required for the explicitly stated destination scope and intended depth. Identify the precise knowledge element; do not treat an entire broad source node as required when only part is needed. |
 | **C — Commonly expected** | Common preparation | Standard in many courses or routes, but not indispensable in every approach. |
 | **H — Helpful** | Helpful background | Improves understanding, fluency or application; can often be developed alongside the destination. |
-| **P — Parallel / alternative** | Parallel or alternative route | Can be studied alongside the destination or replaced by a different route. It is not a prerequisite edge. |
+| **P — Parallel / alternative** | Parallel / alternative relationship | A non-blocking learning connection. P is not a prerequisite edge and must not be used in readiness calculations. |
 
-**Important:** E does not mean “must be learned years earlier”; just-in-time review may be sufficient. C and H must not be silently upgraded to E. P indicates an alternative or parallel relationship, not a dependency.
+**Important:** E applies only to the stated scope, depth and context. It does not mean “must be learned years earlier”; just-in-time review may be sufficient. C and H must not be silently upgraded to E. P is non-blocking, not a dependency. Multiple records between the same pair are permitted only when scope, context or rationale materially differs.
 
 Relationship notation:
 - A —E→ B: A is essential for B at the intended level.
@@ -208,7 +208,7 @@ The table records major relationships. It is intentionally selective, not a comp
 | **K2 Algebraic fluency** | K1 | K0 | K3 (H) |
 | **K4 Functions and graphs** | K2 | K1, K0 | K3 (H) |
 | **K5 Trigonometry** | K2, K3 | K4 | K6 (H) |
-| **K7 Sequences and discrete structures** | K0, basic K1 | K2 | K11 (H/P) |
+| **K7 Sequences and discrete structures** | K0, basic K1 | K2 | K11 (H); programming may also be studied in parallel (P) |
 | **K8 Elementary probability and statistics** | K1, K0 | K7 for counting-based probability | K11 (H) |
 | **K6 Vectors and introductory matrices** | K2 | K3, K4 | K11 (H) |
 | **K9 Introductory calculus** | K2, K4 | K5 for trigonometric calculus; K1 fluency | K6 (H for applications) |
@@ -252,7 +252,7 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G1 — Linear algebra
 **Core destination:** vector spaces, linear maps, bases, dimension, eigenvalues/eigenvectors, inner products and matrix representations.
-- **E:** K2 and K6 (introductory algebra, vectors, matrices and linear systems).
+- **E:** K2; relevant parts of K6 are essential for the matrix/vector-based entry route, but are not a universal prerequisite for every abstract treatment of linear algebra.
 - **C:** K10 for proof-oriented or theoretical treatments.
 - **H:** K9 for applications involving differential equations, optimisation or continuous models.
 - **P:** K11 for computational exploration.
@@ -284,7 +284,8 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G5 — Abstract algebra
 **Core destination:** groups, rings, fields, homomorphisms, quotient structures and structural reasoning.
-- **E:** K10 and relevant parts of K1/K2 (number systems, operations and algebraic manipulation).
+- **E:** K10 for proof-oriented study.
+- **C:** relevant parts of K1/K2 (number systems, operations and algebraic fluency) are common preparation and provide examples; they are not a universal barrier to exploratory entry through symmetry or other concrete structures.
 - **C:** G1 for routes into linear, representation or matrix-group topics.
 - **H:** G3 for modular arithmetic and arithmetic examples.
 - **P:** K7 for discrete examples and symmetry investigations.
@@ -300,10 +301,10 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G7 — Probability theory and mathematical statistics
 **Core destination:** random variables, distributions, expectation, limit theorems, inference and statistical models.
-- **E:** K8 at an introductory level; K1 for algebraic and numerical fluency.
-- **C:** K10 for rigorous probability; K9 and G1 for many advanced statistical treatments.
-- **H:** K7 for combinatorial probability; K11 for simulation and data workflows.
-- **P:** G4 for measure-theoretic probability routes; it is required for some rigorous advanced treatments, not elementary probability.
+- **E:** the probability elements of K8 for routes that build directly from elementary probability; descriptive-statistics elements are not a universal prerequisite.
+- **C:** K1 for numerical fluency; K10 for proof-oriented probability; K9 and G1 for many advanced statistical treatments.
+- **H:** K7 for counting-based probability; K11 for simulation and data workflows.
+- **Scoped advanced dependency:** G4, with measure-theoretic foundations at the required level, is essential for measure-theoretic probability, not introductory probability or all of G7.
 **Leads toward:** stochastic processes, Bayesian statistics, statistical learning, econometrics, biostatistics, quantitative finance and data science.
 
 ### G8 — Topology
@@ -316,7 +317,7 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G9 — Numerical and computational mathematics
 **Core destination:** numerical error, stability, convergence, numerical linear algebra, approximation and computational solution methods.
-- **E:** K2 for algebraic manipulation; K11 for computational implementation in a programming-based route.
+- **E:** K2 for algebraic formulation; K11 only for a route requiring independent programming implementation. A guided or tool-supported introduction need not require prior programming.
 - **C:** K9 and G1 for calculus-based and linear-algebraic methods.
 - **H:** K10 for understanding convergence and correctness; G4 for rigorous numerical analysis.
 - **P:** K7 for algorithmic thinking.
@@ -324,8 +325,8 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G10 — Optimisation, operations research and control
 **Core destination:** objective functions, constraints, linear/nonlinear optimisation, discrete optimisation and dynamic/control systems.
-- **E:** K2 and K4 for formulation; G1 for linear methods in many standard routes.
-- **C:** K9 for continuous optimisation; G2 for discrete and combinatorial optimisation.
+- **E:** K2 and K4 for the stated function-and-constraint formulation route.
+- **C:** G1 for linear optimisation and many control routes; K9 for continuous optimisation; G2 for discrete and combinatorial optimisation.
 - **H:** K8 for stochastic decisions; K11 for computational solution.
 - **P:** K10 for theoretical analysis.
 **Leads toward:** engineering, logistics, economics, machine learning, decision science, control theory and applied mathematics.
@@ -356,10 +357,9 @@ A “gateway” is a common route into a field, not a guarantee of mastery or a 
 
 ### G14 — Information theory, coding and cryptography
 **Core destination:** entropy, coding, error correction, information transmission and mathematical security.
-- **E:** K1 and K2.
-- **C:** G2; G3 for many cryptographic routes; K8 for information-theoretic treatments.
+- **C:** K1 and K2 for quantitative and algebraic fluency; G2 for discrete/coding routes; G3 for number-theoretic cryptography; K8 for probability and information-theoretic treatments.
 - **H:** G1 and K11.
-- **P:** G5 for algebraic coding and cryptographic structures.
+- **P:** G5 for algebraic coding and cryptographic structures. These are route-specific connections, not shared prerequisites for all information theory, coding and cryptography.
 **Leads toward:** coding theory, communication systems, cybersecurity, quantum information and theoretical computer science.
 
 ---
@@ -501,7 +501,7 @@ Each future edge should carry:
 - reviewer and review date;
 - status: proposed, reviewed or validated for a specified context.
 
-“Validated” must always name the context. A relationship validated for one course or programme is not automatically universal.
+Use the shared lifecycle: Proposed → In Review → Reviewed → Validated in Context → Retired. “Validated in Context” must always name the context and supporting evidence. A relationship validated for one course or programme is not automatically universal.
 
 ### Recommended next development
 1. Review the K0–K11 core blocks and G1–G14 gateways with mathematics educators and subject specialists.
@@ -518,7 +518,7 @@ The [Mathematical Prerequisite Dependency Register V1](Mathematical_Prerequisite
 
 ---
 
-## 13. Version record
+## 14. Version record
 
 | Version | Status | Scope |
 |---|---|---|
