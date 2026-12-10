@@ -8,6 +8,8 @@ Mathematical knowledge, fluency and academic attainment remain essential foundat
 
 The detailed graduate vision, design principles, candidate evidence categories and approval filter are defined in [Educational Mission and Design Principles](EDUCATIONAL_MISSION_AND_DESIGN_PRINCIPLES.md).
 
+The [Mathematics Knowledge Atlas V1](../11_MATHEMATICS_KNOWLEDGE_ATLAS/Mathematics_Knowledge_Atlas_V1.md) is a cross-layer navigation map for lifelong learners. It maps mathematical knowledge from foundational ideas through major domains, advanced specialisations, interdisciplinary interfaces and research frontiers. It does not replace Layer A curriculum sources or impose a single learning sequence.
+
 This is a project-designed educational direction, not an official Cambridge mission or framework.
 
 ## 2. Four layers
@@ -101,6 +103,7 @@ Revise or reject proposals that weaken mathematical integrity, misrepresent offi
 | 08_AI_WORKFLOWS | Prompts and AI operating procedures |
 | 09_SPECIALISATION_PATHWAYS | Layer C taxonomy and mathematical prerequisites |
 | 10_MATHEMATICAL_RESEARCH_AND_INNOVATION | Layer D framework and development pathways |
+| 11_MATHEMATICS_KNOWLEDGE_ATLAS | Cross-layer mathematical knowledge map, domain relationships and learning navigation |
 
 ## 7. Qualification and source boundaries
 
