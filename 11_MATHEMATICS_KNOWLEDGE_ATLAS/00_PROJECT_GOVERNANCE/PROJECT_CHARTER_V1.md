@@ -95,9 +95,12 @@ MKA will:
 | Mathematical Prerequisite Dependency Register V1 | Structured relationship records, rationale and review status | Existing project artefact; records are Proposed unless individually reviewed |
 | Project README | Project entry point within the repository | Proposed in this governance change |
 | Project Charter V1 | Project authorisation, boundaries and accountability | Proposed in this governance change |
-| Project Architecture V1 | Internal structure, interfaces and information ownership | Proposed in this governance change |
+| Project Architecture V1 | Internal knowledge model, relationships and ownership interfaces | Proposed in this governance change |
+| Strategic Positioning V1 | Strategic differentiation and development direction | Proposed in this governance change |
+| Knowledge Ecosystem & Linking Policy V1 | External resources, attribution and interoperability | Proposed in this governance change |
+| User Journey & Navigation Model V1 | User entry points and navigation experience | Proposed in this governance change |
 
-This table records intended deliverables and does not upgrade the approval or validation status of existing artefacts.
+This table records intended deliverables and does not upgrade the approval or validation status of existing artefacts. The companion governance documents define their respective subjects; this Charter remains authoritative for MKA's identity, scope, decision rights and project-level success conditions.
 
 ## 9. Relationship with the parent FRMF
 
@@ -113,6 +116,8 @@ MKA is subordinate to FRMF governance and must remain consistent with the parent
 MKA is not Layer E. The four-layer model remains unchanged.
 
 ## 10. Governance and decision rights
+
+The companion governance documents have distinct responsibilities: Project Architecture governs the internal knowledge model and ownership interfaces; Strategic Positioning explains MKA's strategic differentiation and development direction; Knowledge Ecosystem & Linking Policy governs external resources and relationships; User Journey & Navigation Model governs the user-facing navigation experience. They remain subordinate to this Charter and the FRMF parent architecture.
 
 - **FRMF project owner:** approves changes that affect the parent mission, architecture, shared governance or cross-project commitments.
 - **MKA project owner / designated editor:** maintains the Atlas scope, backlog, documentation and proposed changes within approved parent boundaries.

@@ -44,7 +44,7 @@ MKA uses six connected information dimensions. These are information-design dime
 | 3. Relationships | How knowledge elements relate | Prerequisite, supports, generalises, connects, contrasts, application |
 | 4. Learning routes | Possible ways to move between nodes or destinations | Foundation-to-calculus route; discrete-mathematics route |
 | 5. Application interfaces | Where mathematical ideas are used | Computing, physics, engineering, economics, biology |
-| 6. Advanced horizons | Advanced specialisations and research territories | Topology, number theory research, mathematical physics, optimisation |
+| 6. Advanced Domains & Research Frontiers | Advanced specialisations and research territories | Topology, number theory research, mathematical physics, optimisation |
 
 The six dimensions are connected views of one knowledge system, not six independent curricula.
 
@@ -80,7 +80,7 @@ The current prerequisite register uses these project-defined categories:
 | H | Helpful | Enriches understanding or supports an application without being a general requirement. |
 | P | Parallel | Can be developed alongside the destination or offers an alternative route; it is not a blocking prerequisite. |
 
-These codes are a project-designed convention, not official mathematical or Cambridge classifications. A future revision may refine them, but must preserve traceability and explain any migration.
+These codes are a project-designed convention, not official mathematical or Cambridge classifications. This table is the authoritative definition of E/C/H/P for MKA. Other documents may explain how users encounter these relationships but must not redefine them. A future revision may refine them, but must preserve traceability and explain any migration.
 
 ### 5.2 Relationship record fields
 
@@ -97,7 +97,7 @@ A reviewable dependency record should include, where applicable:
 - reviewer and review date;
 - known alternatives or exceptions.
 
-### 5.3 Status discipline
+### 5.3 Relationship status discipline
 
 Use status labels consistently:
 - **Proposed:** drafted or transcribed, not yet reviewed sufficiently.
@@ -107,6 +107,20 @@ Use status labels consistently:
 - **Retired:** no longer recommended; preserve its history and replacement reference.
 
 A relationship validated in one context is not automatically universal.
+
+### 5.4 Knowledge content lifecycle
+
+Knowledge nodes and Atlas content use a separate lifecycle from prerequisite relationships:
+
+| Status | Meaning |
+|---|---|
+| Draft | Content is being created and has not entered formal review. |
+| In Review | Content is undergoing the required mathematical, source or domain review. |
+| Reviewed | Required reviews are complete and recorded; this does not by itself authorise public release. |
+| Published | Content is approved for the relevant MKA release or publication context. |
+| Retired | Content is no longer maintained as current; preserve its history and replacement reference where applicable. |
+
+Review dimensions such as mathematical review, source checking and pedagogical review should be recorded as evidence or review metadata, not mixed with the content lifecycle status. A published node may later return to review when materially changed.
 
 ## 6. Internal repository structure
 
@@ -119,11 +133,14 @@ The structure below separates project governance from mathematical content. It d
 - 00_PROJECT_GOVERNANCE/
   - PROJECT_CHARTER_V1.md
   - PROJECT_ARCHITECTURE_V1.md
+  - STRATEGIC_POSITIONING_V1.md
+  - KNOWLEDGE_ECOSYSTEM_AND_LINKING_POLICY_V1.md
+  - USER_JOURNEY_AND_NAVIGATION_MODEL_V1.md
 - 01_CORE_KNOWLEDGE_AND_PREREQUISITES/
   - Mathematical_Core_Knowledge_and_Prerequisite_Map_V1.md
   - Mathematical_Prerequisite_Dependency_Register_V1.md
 
-The two governance files and README are introduced by this V1 governance change. Existing core knowledge files remain in their current location.
+The five governance documents and README form the current MKA governance set on this branch. Existing core knowledge files remain in their current location.
 
 ### 6.2 Possible future extensions
 
@@ -151,8 +168,9 @@ MKA should provide links, identifiers and navigation relationships to parent-own
 | Six specialisation families and specialist prerequisite matrix | FRMF Layer C / 09_SPECIALISATION_PATHWAYS | Link mathematical domains and nodes to specialist families |
 | Research and innovation capability framework | FRMF Layer D / 10_MATHEMATICAL_RESEARCH_AND_INNOVATION | Link advanced knowledge territories to research and innovation contexts |
 | Atlas taxonomy, node relationships and navigation | MKA / 11_MATHEMATICS_KNOWLEDGE_ATLAS | Maintain the Atlas source artefacts and their review status |
+| External resources and ecosystem relationships | MKA / Knowledge Ecosystem & Linking Policy | Maintain external-resource metadata, attribution, link status and relationship transparency; do not redefine internal node ownership |
 
-Where an Atlas relationship depends on a curriculum or specialist requirement, cite the parent-owned source rather than copying its authority into an Atlas document.
+Where an Atlas relationship depends on a curriculum or specialist requirement, cite the parent-owned source rather than copying its authority into an Atlas document. External resource selection, metadata, attribution, link maintenance and partnership transparency are governed by the MKA Knowledge Ecosystem & Linking Policy.
 
 ## 8. Node and identifier design
 

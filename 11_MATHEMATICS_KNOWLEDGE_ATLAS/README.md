@@ -111,8 +111,12 @@ Project-level scope and responsibilities are defined in:
 - [Project Charter V1](00_PROJECT_GOVERNANCE/PROJECT_CHARTER_V1.md)
 - [Project Architecture V1](00_PROJECT_GOVERNANCE/PROJECT_ARCHITECTURE_V1.md)
 
-A document's presence in the repository does not imply approval or validation. Each artefact must state its own version, status, scope, sources and review needs.
+Strategic positioning and navigation governance are defined in:
+- [Strategic Positioning V1](00_PROJECT_GOVERNANCE/STRATEGIC_POSITIONING_V1.md)
+- [Knowledge Ecosystem and Linking Policy V1](00_PROJECT_GOVERNANCE/KNOWLEDGE_ECOSYSTEM_AND_LINKING_POLICY_V1.md)
+- [User Journey and Navigation Model V1](00_PROJECT_GOVERNANCE/USER_JOURNEY_AND_NAVIGATION_MODEL_V1.md)
 
+A document's presence in the repository does not imply approval or validation. Each artefact must state its own version, status, scope, sources and review needs.
 ## 10. Version record
 
 | Version | Status | Summary |

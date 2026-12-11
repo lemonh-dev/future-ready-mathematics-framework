@@ -17,13 +17,15 @@ It serves the wider project mission:
 
 > Develop people who can use mathematics to understand the world, solve meaningful problems, and create new value.
 
-The Atlas has five purposes:
+The Atlas is intended to deliver five learner-facing outcomes:
 
-1. **Orient:** show the major territories of mathematics without reducing the subject to a school syllabus.
-2. **Connect:** reveal relationships among concepts, structures, methods and fields.
-3. **Navigate:** help learners identify entry points, prerequisites and possible learning routes.
-4. **Inspire:** connect mathematical ideas to beautiful patterns, powerful explanations, scientific discoveries and meaningful problems.
-5. **Open horizons:** show that advanced mathematics is a living discipline with active research, unresolved questions and new directions.
+1. **Landscape awareness:** understand the breadth and major territories of mathematics without reducing the subject to a school syllabus.
+2. **Conceptual understanding:** recognise relationships among concepts, structures, methods and fields.
+3. **Pathway awareness:** identify possible entry points, prerequisite knowledge and alternative learning routes.
+4. **Curiosity and motivation:** encounter beautiful patterns, powerful explanations, scientific discoveries and meaningful problems.
+5. **Awareness of continuing discovery:** understand that advanced mathematics is a living discipline with active research, unresolved questions and new directions.
+
+These are educational outcomes, not a second set of navigation functions. The five user-facing functions — Locate, Navigate, Connect, Explore and Discover — are defined in User Journey & Navigation Model V1.
 
 The Atlas is designed for lifelong learning. A child, school student, university student, teacher, professional, independent learner or researcher can use it from a different starting point.
 
@@ -675,7 +677,8 @@ Each future topic or field page should use a consistent record:
 | Advanced directions | More specialised topics |
 | Research frontier | Current questions, only when verified |
 | Sources | Reliable textbooks, university material, professional societies or research sources |
-| Review status | Draft, mathematically reviewed, source-checked or updated |
+| Content status | Draft, In Review, Reviewed, Published or Retired, following Project Architecture V1 |
+| Review evidence | Mathematical review, source checking, pedagogical review, reviewer/date and review context, as applicable |
 
 Do not assign an official Cambridge syllabus code to an Atlas entry unless it is verified against the exact official syllabus and version. Atlas IDs are project identifiers, not Cambridge codes.
 
