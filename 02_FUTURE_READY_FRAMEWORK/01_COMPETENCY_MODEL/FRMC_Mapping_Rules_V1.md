@@ -11,7 +11,7 @@ This document sets the rules for connecting an FRMC competency to Layer A curric
 | Field | Requirement |
 |---|---|
 | Mapping ID | Unique project identifier |
-| Qualification | Primary / Lower Secondary / IGCSE / AS & A Level |
+| Qualification | Early Years / Primary / Lower Secondary / Upper Secondary (IGCSE or O Level) / Cambridge Advanced (AS & A Level) |
 | Syllabus / framework version | Exact version or explicitly Unverified |
 | Layer A topic | Source-aligned topic name |
 | Layer A anchor | Verified LO, syllabus statement or documented curriculum objective |

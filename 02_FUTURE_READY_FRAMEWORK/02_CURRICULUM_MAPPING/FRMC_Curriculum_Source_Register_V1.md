@@ -17,10 +17,11 @@ A lower-level source cannot silently override a higher-level source. Record conf
 
 | Source ID | Qualification | Official subject/code | Source | Version / coverage | Use | Status |
 |---|---|---|---|---|---|---|
-| SRC-PRI-0096 | Cambridge Primary | Mathematics 0096 | Official programme page | Current programme overview; exact framework file/version still to be captured | Confirm strands and programme context | Partially verified |
-| SRC-LS-0862 | Cambridge Lower Secondary | Mathematics 0862 | Official programme page | Current programme overview; exact framework file/version still to be captured | Confirm strands and programme context | Partially verified |
-| SRC-IG-0580 | Cambridge IGCSE | Mathematics 0580 | Official subject page and syllabus PDFs | Separate 2025–2027 and 2028–2030 versions are published | Select cohort, then map exact content and assessment | Partially verified |
-| SRC-AL-9709 | Cambridge International AS & A Level | Mathematics 9709 | Official subject page and syllabus PDFs | 2026–2027 and 2028–2030 versions are published; route choices apply | Select cohort and route, then map exact content | Partially verified |
+| SRC-EY | Cambridge Early Years (Age 3+) | Early Years Foundation / Mathematical development | Official programme source still to be captured | Exact curriculum framework/version pending | Confirm developmental areas and orientation context | Unverified (pending source capture) |
+| SRC-PRI-0096 | Cambridge Primary (Age 5+) | Mathematics 0096 | Official programme page | Current programme overview; exact framework file/version still to be captured | Confirm strands and programme context | Partially verified |
+| SRC-LS-0862 | Cambridge Lower Secondary (Age 11+) | Mathematics 0862 | Official programme page | Current programme overview; exact framework file/version still to be captured | Confirm strands and programme context | Partially verified |
+| SRC-IG-0580 | Cambridge Upper Secondary (Age 14+ · IGCSE & O Level) | Mathematics 0580 (and O Level where applicable) | Official subject page and syllabus PDFs | Separate 2025–2027 and 2028–2030 versions are published | Select cohort, then map exact content and assessment | Partially verified |
+| SRC-AL-9709 | Cambridge Advanced (Age 16+ · AS & A Level) | Mathematics 9709 | Official subject page and syllabus PDFs | 2026–2027 and 2028–2030 versions are published; route choices apply | Select cohort and route, then map exact content | Partially verified |
 | SRC-LO-WB-V3 | Primary / Lower Secondary | Project LO database | `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator` | Workbook version 3.0, per existing project governance documentation | Primary/Lower Secondary LO lookup | Asset not present in this module workspace; ingestion/check pending |
 
 ## 3. Official source URLs

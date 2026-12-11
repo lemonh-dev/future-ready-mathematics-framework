@@ -4,7 +4,7 @@
 **Parent Framework:** FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)  
 **Document ID:** MKA-GOV-04  
 **Version:** V1  
-**Status:** Proposed — pending project-owner approval  
+**Status:** Approved — Baseline V1  
 **Document Type:** Knowledge Ecosystem Governance
 
 ---

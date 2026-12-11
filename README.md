@@ -1,4 +1,4 @@
-# Cambridge Maths Teacher — Mathematics Knowledge Atlas
+# FUTURE-READY MATHEMATICS FRAMEWORK (FRMF) — Mathematics Knowledge Atlas
 
 ## Educational mission
 
@@ -33,12 +33,13 @@ D1 Mathematical Inquiry · D2 Mathematical Discovery · D3 Mathematical Research
 
 ## Trạng thái và phạm vi
 
-| Qualification | Trạng thái |
-|---|---|
-| Cambridge Primary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
-| Cambridge Lower Secondary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
-| Cambridge IGCSE Mathematics | Cần bổ sung syllabus/version chính thức trước mapping chi tiết |
-| Cambridge International AS & A Level Mathematics | Cần xác nhận syllabus, route và version trước mapping chi tiết |
+| Cambridge Pathway Stage | Phạm vi / Qualification | Trạng thái |
+|---|---|---|
+| **Cambridge Early Years** (Age 3+ · Giai đoạn giáo dục mầm non) | Early Years | Cần bổ sung nguồn chương trình chính thức và version trước khi mapping |
+| **Cambridge Primary** (Age 5+ · Mathematics, Science và các môn học khác) | Cambridge Primary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
+| **Cambridge Lower Secondary** (Age 11+ · Mathematics, Science và các môn học khác) | Cambridge Lower Secondary Mathematics | Có tài liệu tổng quan và quy trình tra cứu LO; mapping chi tiết phải đối chiếu workbook authoritative |
+| **Cambridge Upper Secondary** (Age 14+ · Cambridge IGCSE và Cambridge O Level) | Cambridge IGCSE & O Level Mathematics | Cần bổ sung syllabus/version chính thức trước mapping chi tiết |
+| **Cambridge Advanced** (Age 16+ · Cambridge International AS & A Level) | Cambridge International AS & A Level Mathematics | Cần xác nhận syllabus, route và version trước mapping chi tiết |
 
 Layer B, C và D là framework do dự án thiết kế, không phải framework/syllabus chính thức hoặc được Cambridge chứng nhận. Folder hoặc tài liệu được tạo không đồng nghĩa mapping hay framework đã được kiểm định.
 

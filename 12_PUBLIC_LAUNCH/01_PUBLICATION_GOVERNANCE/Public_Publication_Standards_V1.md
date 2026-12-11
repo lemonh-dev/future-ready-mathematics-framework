@@ -4,7 +4,7 @@
 
 **Document ID:** FRMF-PUB-STD-001  
 **Version:** V1.0  
-**Status:** Proposed  
+**Status:** Approved — Baseline V1  
 **Owner:** FUTURE-READY MATHEMATICS FRAMEWORK  
 **Applies to:** Public articles, maps, learning pathways, diagrams, downloadable resources and other published content
 

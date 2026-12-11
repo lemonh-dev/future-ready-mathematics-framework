@@ -1,7 +1,7 @@
 # Educational Mission and Design Principles
 
 **Status:** Project governance document — V1  
-**Applies to:** The whole Cambridge Maths Teacher knowledge base and its four-layer educational architecture  
+**Applies to:** The whole FUTURE-READY MATHEMATICS FRAMEWORK (FRMF) knowledge base and its four-layer educational architecture  
 **Authority:** Project-designed educational direction; not an official Cambridge document or framework
 
 ## 1. Educational mission
@@ -149,4 +149,4 @@ A proposal should be revised or rejected when it weakens mathematical integrity,
 
 ## 9. Scope and status
 
-This document expresses the educational mission and design principles of the **Cambridge Maths Teacher project**. It is not a Cambridge International publication, syllabus, qualification standard or endorsement. The four-layer architecture and associated competency, specialisation and research models are project-designed. Their effectiveness requires ongoing classroom piloting, expert review and revision.
+This document expresses the educational mission and design principles of the **FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)** project. It is not a Cambridge International publication, syllabus, qualification standard or endorsement. The four-layer architecture and associated competency, specialisation and research models are project-designed. Their effectiveness requires ongoing classroom piloting, expert review and revision.

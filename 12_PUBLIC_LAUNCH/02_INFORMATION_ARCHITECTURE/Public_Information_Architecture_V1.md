@@ -4,7 +4,7 @@
 
 **Document ID:** FRMF-PUB-IA-001  
 **Version:** V1.0  
-**Status:** Proposed  
+**Status:** Approved — Baseline V1  
 **Owner:** FUTURE-READY MATHEMATICS FRAMEWORK  
 **Strategic model:** Open Knowledge  
 **Primary audience:** Everyone, without age or prior-knowledge restrictions  

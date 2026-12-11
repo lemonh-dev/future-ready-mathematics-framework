@@ -107,9 +107,9 @@ Revise or reject proposals that weaken mathematical integrity, misrepresent offi
 
 ## 7. Qualification and source boundaries
 
-Qualification folders isolate Primary, Lower Secondary, IGCSE and AS & A Level sources. IGCSE/A Level mappings must not be inferred from other qualifications. The existence of a folder or a high-level map does not establish verified Learning Objective coverage.
+Qualification folders isolate all five Cambridge Pathway stages while preserving existing repository paths: Cambridge Early Years (`00_EARLY_YEARS`, Age 3+), Cambridge Primary (`01_PRIMARY`, Age 5+), Cambridge Lower Secondary (`02_LOWER_SECONDARY`, Age 11+), Cambridge Upper Secondary (`03_IGCSE`, Age 14+ · Cambridge IGCSE and Cambridge O Level) and Cambridge Advanced (`04_AS_A_LEVEL`, Age 16+ · Cambridge International AS & A Level). Upper Secondary and Advanced mappings must not be inferred from other qualifications. The existence of a folder or a high-level map does not establish verified Learning Objective coverage.
 
-The project currently identifies `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator`, as the authoritative LO source for Primary/Lower Secondary; consult the actual workbook before exact mapping. IGCSE and AS & A Level require their own syllabus versions and routes.
+The project currently identifies `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator`, as the authoritative LO source for Primary/Lower Secondary; consult the actual workbook before exact mapping. Early Years, Upper Secondary (IGCSE / O Level) and Cambridge Advanced (AS & A Level) require their own official curriculum/syllabus versions and routes.
 
 ## 8. Change control
 

@@ -1,9 +1,10 @@
 # Mathematics Knowledge Atlas — Project Architecture V1
 
+**Document ID:** MKA-GOV-02  
 **Project ID:** FRMF-SP-01  
 **Parent:** FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)  
 **Version:** V1  
-**Status:** Proposed — pending project-owner approval  
+**Status:** Approved — Baseline V1  
 **Purpose:** Define the internal knowledge architecture and interfaces of the Mathematics Knowledge Atlas.
 
 ---

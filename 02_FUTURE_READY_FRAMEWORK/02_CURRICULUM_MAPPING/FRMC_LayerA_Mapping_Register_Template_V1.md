@@ -9,7 +9,7 @@
 |---|---|
 | Mapping ID | `MAP-[QUAL]-[STAGE/YEAR]-[NNN]` |
 | Record version | 1.0 |
-| Qualification | Primary / Lower Secondary / IGCSE / AS & A Level |
+| Qualification | Early Years / Primary / Lower Secondary / Upper Secondary (IGCSE or O Level) / Cambridge Advanced (AS & A Level) |
 | Subject and code | Exact official title and code |
 | Stage / year / component | Exact stage, examination year, paper/component or route as applicable |
 | Syllabus / framework version | Exact version; otherwise Unverified |

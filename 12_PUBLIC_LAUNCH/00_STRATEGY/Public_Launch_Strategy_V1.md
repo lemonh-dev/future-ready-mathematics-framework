@@ -3,7 +3,7 @@
 
 **Document ID:** FRMF-PUB-STR-001
 **Version:** V1.0
-**Status:** Proposed – Strategic Baseline
+**Status:** Approved – Strategic Baseline V1
 **Project:** FUTURE-READY MATHEMATICS FRAMEWORK
 **Strategic Model:** Open Knowledge
 **Primary Audience:** Everyone – No Age or Prior-Knowledge Restrictions

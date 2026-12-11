@@ -40,10 +40,11 @@ It provides two distinct mapping layers:
 
 | Qualification | Official source orientation | Detailed mapping status |
 |---|---|---|
-| Cambridge Primary Mathematics (0096) | Official programme overview identifies Number; Geometry and Measure; Statistics and Probability, and Thinking and Working Mathematically | Pending exact LO source/workbook check |
-| Cambridge Lower Secondary Mathematics (0862) | Official programme overview identifies Number; Algebra, Geometry and Measure; Statistics and Probability, and Thinking and Working Mathematically | Pending exact LO source/workbook check |
-| Cambridge IGCSE Mathematics (0580) | Official syllabus family and examination years are published; content and assessment objectives must be checked for the selected year | Pending full selected-version syllabus extraction and mapping |
-| Cambridge International AS & A Level Mathematics (9709) | Official syllabus family publishes multiple examination-year versions and route choices | Pending route- and version-specific content mapping |
+| Cambridge Early Years (Age 3+) | Foundational early-childhood stage of the five-stage Cambridge Pathway | Pending official curriculum source capture and version lock |
+| Cambridge Primary Mathematics (0096, Age 5+) | Official programme overview identifies Number; Geometry and Measure; Statistics and Probability, and Thinking and Working Mathematically | Pending exact LO source/workbook check |
+| Cambridge Lower Secondary Mathematics (0862, Age 11+) | Official programme overview identifies Number; Algebra, Geometry and Measure; Statistics and Probability, and Thinking and Working Mathematically | Pending exact LO source/workbook check |
+| Cambridge Upper Secondary — IGCSE (0580) & O Level (Age 14+) | Official syllabus family and examination years are published for IGCSE 0580; content and assessment objectives must be checked for the selected year (and O Level if in scope) | Pending full selected-version syllabus extraction and mapping |
+| Cambridge Advanced — AS & A Level (9709, Age 16+) | Official syllabus family publishes multiple examination-year versions and route choices | Pending route- and version-specific content mapping |
 
 The project currently identifies `STATIC_Math_Library_v3.0.xlsx`, sheet `Curriculum_Navigator`, as the authoritative LO source for Primary and Lower Secondary. This workbook is a separately managed asset and was not available during creation of this module. Therefore no individual LO code or row is asserted here.
 

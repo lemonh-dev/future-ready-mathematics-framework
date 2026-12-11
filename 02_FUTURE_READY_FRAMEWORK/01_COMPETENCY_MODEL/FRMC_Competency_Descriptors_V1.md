@@ -3,9 +3,9 @@
 **Framework:** Future-Ready Mathematics Competency (FRMC)  
 **Layer:** B — Future-Ready Mathematics Framework  
 **Status:** Project-designed framework; not an official Cambridge curriculum, syllabus, assessment objective or endorsed standard.  
-**Owner:** Cambridge Maths Teacher project  
+**Owner:** FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)  
 **Version:** 1.0  
-**Applies across:** Cambridge Primary → Lower Secondary → IGCSE → AS & A Level, subject to qualification-specific curriculum verification.
+**Applies across:** Five-stage Cambridge Pathway (Early Years [pending source capture] → Primary → Lower Secondary → Upper Secondary [IGCSE / O Level] → Cambridge Advanced [AS & A Level]), subject to qualification-specific curriculum verification.
 
 ---
 

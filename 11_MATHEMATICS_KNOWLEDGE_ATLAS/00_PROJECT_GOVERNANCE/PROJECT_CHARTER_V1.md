@@ -1,10 +1,11 @@
 # Mathematics Knowledge Atlas — Project Charter V1
 
+**Document ID:** MKA-GOV-01  
 **Project ID:** FRMF-SP-01  
 **Parent project:** FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)  
 **Repository:** future-ready-mathematics-framework  
 **Version:** V1  
-**Status:** Proposed — pending project-owner approval  
+**Status:** Approved — Baseline V1  
 **Document type:** Child-project governance
 
 ---

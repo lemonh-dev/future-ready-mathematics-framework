@@ -4,7 +4,7 @@
 
 **Document ID:** FRMF-PUB-BKL-001  
 **Version:** V1.0  
-**Status:** Proposed  
+**Status:** Approved — Baseline V1  
 **Planning basis:** Public Launch Strategy V1  
 **Delivery model:** Incremental Open Knowledge release  
 **Priority rule:** Deliver a trustworthy, usable public knowledge experience before adding advanced platform features.

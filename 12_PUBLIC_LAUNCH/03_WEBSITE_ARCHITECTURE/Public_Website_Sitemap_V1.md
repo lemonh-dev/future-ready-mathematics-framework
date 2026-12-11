@@ -4,7 +4,7 @@
 
 **Document ID:** FRMF-PUB-SITE-001  
 **Version:** V1.0  
-**Status:** Proposed  
+**Status:** Approved — Baseline V1  
 **Purpose:** Public website structure and navigation specification  
 **Related documents:** Public Information Architecture V1; Public Publication Standards V1
 

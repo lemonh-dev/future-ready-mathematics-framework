@@ -2,7 +2,7 @@
 
 **Workstream:** Public Launch V1  
 **Parent repository:** [future-ready-mathematics-framework](https://github.com/lemonh-dev/future-ready-mathematics-framework)  
-**Status:** Proposed — repository structure established; deliverables remain subject to their individual status.
+**Status:** Approved — Baseline V1 (deliverables and individual pages remain subject to their respective publication review statuses).
 
 ## Purpose
 
@@ -22,7 +22,7 @@ It does **not** own or duplicate the underlying mathematical knowledge taxonomy.
 | `03_WEBSITE_ARCHITECTURE` | Website sitemap, page roles and URL/navigation structure | [Public_Website_Sitemap_V1.md](03_WEBSITE_ARCHITECTURE/Public_Website_Sitemap_V1.md) |
 | `04_EXECUTION` | Delivery workstreams, backlog, dependencies, release gates and metrics | [Public_Launch_Backlog_V1.md](04_EXECUTION/Public_Launch_Backlog_V1.md) |
 
-The five Public Launch V1 documents are stored in their designated workstream folders. Their individual status remains **Proposed** until reviewed and approved.
+The five Public Launch V1 documents are stored in their designated workstream folders and have been approved as the **Public Launch V1 Baseline**. Individual public knowledge deliverables remain subject to the publication workflow before public release.
 
 ## Official storage
 

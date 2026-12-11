@@ -4,7 +4,7 @@
 **Parent Framework:** FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)  
 **Document ID:** MKA-GOV-05  
 **Version:** V1  
-**Status:** Proposed — pending project-owner approval  
+**Status:** Approved — Baseline V1  
 **Document Type:** User Experience and Navigation Architecture
 
 ---

@@ -15,7 +15,11 @@ This document identifies where the six FRMC competencies may be developed throug
 
 ## 2. Qualification context
 
-### Cambridge Primary Mathematics — 0096
+### Cambridge Early Years (Age 3+ · Giai đoạn giáo dục mầm non)
+
+Cambridge Early Years represents the foundational early-childhood stage of the five-stage Cambridge Pathway (Age 3+). Detailed FRMC mapping at this stage is **pending official curriculum source capture** and must not be extrapolated from Primary 0096.
+
+### Cambridge Primary Mathematics — 0096 (Age 5+)
 
 The official programme overview describes three strands: Number; Geometry and Measure; Statistics and Probability. It also describes Thinking and Working Mathematically, including making sense of ideas, connecting facts/procedures/concepts, challenging ideas and providing evidence for conjectures and solutions.
 
@@ -27,7 +31,7 @@ Project mapping emphasis:
 - FR5 through simple comparisons involving quantities, measures or data where criteria are explicit.
 - FR6 through trying a second representation or transferring a familiar method to a changed example.
 
-### Cambridge Lower Secondary Mathematics — 0862
+### Cambridge Lower Secondary Mathematics — 0862 (Age 11+)
 
 The official programme overview describes Number; Algebra, Geometry and Measure; Statistics and Probability, with Thinking and Working Mathematically and connections among facts, procedures and concepts.
 
@@ -39,7 +43,7 @@ Project mapping emphasis:
 - FR5 through proportional, statistical or probabilistic comparisons with stated criteria and constraints.
 - FR6 through transfer across representations, topics and unfamiliar problem forms.
 
-### Cambridge IGCSE Mathematics — 0580
+### Cambridge Upper Secondary — Cambridge IGCSE Mathematics 0580 & Cambridge O Level (Age 14+)
 
 The exact syllabus year must be selected before detailed mapping. Cambridge publishes distinct syllabus versions for different examination years. For 2028–2030, use the corresponding official syllabus and updates; for 2025–2027 candidates, retain that syllabus as a separate version.
 
@@ -53,7 +57,7 @@ Project mapping emphasis:
 
 The 2025–2027 syllabus describes AO1 (Knowledge and understanding of mathematical techniques) and AO2 (Analyse, interpret and communicate mathematically). These are official Cambridge assessment objectives for that syllabus version, not FRMC competencies. Do not automatically equate AO1 with FR1 or AO2 with FR2–FR6. Check the relevant syllabus version before using AO language.
 
-### Cambridge International AS & A Level Mathematics — 9709
+### Cambridge Advanced — Cambridge International AS & A Level Mathematics 9709 (Age 16+)
 
 The syllabus version and route must be recorded. Cambridge describes AS routes including Pure Mathematics only, Pure Mathematics with Mechanics, or Pure Mathematics with Probability & Statistics; A Level routes also depend on applied mathematics choices.
 
@@ -109,10 +113,11 @@ These examples are evidence prompts designed by the project. They are not copied
 
 | Qualification | Current status | Required next action |
 |---|---|---|
-| Primary 0096 | Partially verified at programme-overview level | Load authoritative workbook; identify exact stage/strand/LO; review each proposed link |
-| Lower Secondary 0862 | Partially verified at programme-overview level | Load authoritative workbook; identify exact stage/strand/LO; review each proposed link |
-| IGCSE 0580 | Partially verified at syllabus-family level | Select examination cohort and exact syllabus/update; extract content statements and assessment objectives |
-| AS & A Level 9709 | Partially verified at syllabus-family level | Select examination cohort and route; extract Pure and selected applied content |
+| Early Years (Age 3+) | Pending official source capture | Obtain and archive official Cambridge Early Years curriculum framework; define age-appropriate play/inquiry orientation before any FRMC mapping |
+| Primary 0096 (Age 5+) | Partially verified at programme-overview level | Load authoritative workbook; identify exact stage/strand/LO; review each proposed link |
+| Lower Secondary 0862 (Age 11+) | Partially verified at programme-overview level | Load authoritative workbook; identify exact stage/strand/LO; review each proposed link |
+| Upper Secondary — IGCSE 0580 (& O Level, Age 14+) | Partially verified at syllabus-family level (IGCSE 0580) | Select examination cohort and exact syllabus/update (and O Level syllabus if in scope); extract content statements and assessment objectives |
+| Cambridge Advanced — AS & A Level 9709 (Age 16+) | Partially verified at syllabus-family level | Select examination cohort and route; extract Pure and selected applied content |
 
 ## 7. Source notes
 

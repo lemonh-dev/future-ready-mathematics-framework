@@ -4,13 +4,13 @@
 
 ## 1. Purpose
 
-This matrix summarizes how the six FRMC competencies may develop in depth and independence across four qualification phases. It is a planning aid for teachers and activity designers, not a learner ranking system or age-based expectation.
+This matrix summarizes how the six FRMC competencies may develop in depth and independence across the qualification phases from Primary through Cambridge Advanced (Early Years orientation is pending official curriculum source capture; Upper Secondary covers IGCSE and O Level). It is a planning aid for teachers and activity designers, not a learner ranking system or age-based expectation.
 
 Read it alongside [FRMC Competency Descriptors V1](FRMC_Competency_Descriptors_V1.md). The full descriptors take precedence when a short matrix could be ambiguous.
 
 ## 2. Cross-stage progression
 
-| Competency | Primary | Lower Secondary | IGCSE | AS & A Level |
+| Competency | Primary (Age 5+) | Lower Secondary (Age 11+) | Upper Secondary — IGCSE & O Level (Age 14+) | Cambridge Advanced — AS & A Level (Age 16+) |
 |---|---|---|---|---|
 | **FR1 Fluency** | Accurate number work, estimation, simple strategy choice and checking | Flexible methods and connections across representations and topics | Independent selection and accurate execution of multi-step syllabus methods | Accurate, efficient use of advanced methods; attention to conditions and precision |
 | **FR2 Reasoning** | Describe patterns, explain choices and give reasons with examples | Connect representations, test conjectures, generalise and identify errors | Justify methods and conclusions in multi-step/unfamiliar tasks | Construct rigorous arguments; examine assumptions, restrictions and validity |

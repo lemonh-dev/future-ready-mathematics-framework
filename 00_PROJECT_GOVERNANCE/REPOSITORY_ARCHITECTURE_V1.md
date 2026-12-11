@@ -1,9 +1,9 @@
 # Repository Architecture V1
 
-**Repository:** [lemonh-dev/mathematics-knowledge-atlas](https://github.com/lemonh-dev/mathematics-knowledge-atlas)  
+**Repository:** [lemonh-dev/future-ready-mathematics-framework](https://github.com/lemonh-dev/future-ready-mathematics-framework)  
 **Document ID:** MKA-GOV-REPO-001  
 **Version:** V1.0  
-**Status:** Proposed — pending repository-owner approval  
+**Status:** Approved — Baseline V1  
 **Authority:** Project repository governance  
 **Effective scope:** Repository structure, document ownership, naming, lifecycle and cross-folder relationships
 
@@ -11,7 +11,7 @@
 
 ## 1. Purpose
 
-This document establishes the unified operating architecture for the `mathematics-knowledge-atlas` repository.
+This document establishes the unified operating architecture for the `future-ready-mathematics-framework` repository.
 
 It defines:
 - the responsibility and boundaries of each top-level folder;
@@ -24,7 +24,7 @@ This is the repository's operational architecture. It complements, and does not 
 
 ## 2. Repository identity and governing model
 
-The repository is the version-controlled knowledge base and development workspace for the Cambridge Maths Teacher / Mathematics Knowledge Atlas project.
+The repository is the version-controlled knowledge base and development workspace for the **FUTURE-READY MATHEMATICS FRAMEWORK (FRMF)** and its child project **Mathematics Knowledge Atlas (MKA)**.
 
 The project combines two complementary views:
 
@@ -46,7 +46,7 @@ The Mathematics Knowledge Atlas is a cross-layer navigation map, not a replaceme
 The following structure is the approved target architecture for V1. It preserves the existing numbered modules and adds Public Launch as the next workstream. Existing paths are not to be renamed or moved merely to make the tree look uniform.
 
 ```text
-mathematics-knowledge-atlas/
+future-ready-mathematics-framework/
 │
 ├── README.md
 │
@@ -57,12 +57,13 @@ mathematics-knowledge-atlas/
 │   ├── project policies, source register and change records
 │   └── project-level templates and indexes
 │
-├── 01_CURRICULUM/                         # Layer A
-│   ├── shared/
-│   ├── Cambridge_Primary/
-│   ├── Cambridge_Lower_Secondary/
-│   ├── Cambridge_IGCSE/
-│   └── Cambridge_AS_A_Level/
+├── 01_CURRICULUM/                         # Layer A (Cambridge Pathway 5 stages)
+│   ├── shared/                            # (actual folder: 00_SHARED_FRAMEWORK)
+│   ├── Cambridge_Early_Years/             # (actual folder: 00_EARLY_YEARS, Age 3+)
+│   ├── Cambridge_Primary/                 # (actual folder: 01_PRIMARY, Age 5+)
+│   ├── Cambridge_Lower_Secondary/         # (actual folder: 02_LOWER_SECONDARY, Age 11+)
+│   ├── Cambridge_IGCSE/                   # (actual folder: 03_IGCSE — Upper Secondary: IGCSE & O Level, Age 14+)
+│   └── Cambridge_AS_A_LEVEL/              # (actual folder: 04_AS_A_LEVEL — Cambridge Advanced: AS & A Level, Age 16+)
 │
 ├── 02_FUTURE_READY_FRAMEWORK/             # Layer B / FRMC
 │   ├── competencies/
